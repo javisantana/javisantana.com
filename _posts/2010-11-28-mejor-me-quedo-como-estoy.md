@@ -9,7 +9,7 @@ tags:
 - personal
 ---
 
-Hace hoy 9 años me operaron de corazón. Era un [problema congénito](http://www.texasheartinstitute.org/HIC/Topics_Esp/Cond/aseptal_sp.cfm) que en palabras textuales del médico "lo resolvía con una mano atada a la espalda" a pesar de que ya era un caso grave (de hecho mi parte derecha del corazón es más grande de lo normal).
+Hace hoy 9 años me operaron de corazón. Era un [problema congénito](https://es.wikipedia.org/wiki/Comunicaci%C3%B3n_interventricular) que en palabras textuales del médico "lo resolvía con una mano atada a la espalda" a pesar de que ya era un caso grave (de hecho mi parte derecha del corazón es más grande de lo normal).
 
   
 
