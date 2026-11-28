@@ -1,6 +1,6 @@
 ---
 name: 'mejor me quedo como estoy'
-title: 'mejor me quedo como estoy'
+title: 'Mejor me quedo como estoy'
 date: 2010-11-28T21:13:00.004+01:00
 layout: post2
 published: true
